@@ -7,4 +7,5 @@ export default function Place({ place }) {
       </button>
     </li>
   );
+  
 }
